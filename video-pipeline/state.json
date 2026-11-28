@@ -307,15 +307,16 @@
     "solo-top-5-securite-maison-luxe-B00ITRSOCM",
     "solo-top-5-serrures-alarmes-connectees-B0718W696D",
     "solo-top-5-serrures-connectees-nuki-alternatives-B0F2HM2P6F",
-    "solo-top-5-sirenes-alarme-exterieures-connectees-B07GXX89V3"
+    "solo-top-5-sirenes-alarme-exterieures-connectees-B07GXX89V3",
+    "solo-top-5-sonnettes-video-connectees-B0CF8RPX5M"
   ],
-  "lastRunAt": "2026-11-28T17:02:16.642Z",
+  "lastRunAt": "2026-11-28T22:12:20.446Z",
   "dailyCounts": {
     "date": "2026-11-28",
     "requete": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 3
+    "solo": 4
   },
-  "soloIndex": 179
+  "soloIndex": 180
 }
