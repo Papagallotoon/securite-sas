@@ -311,15 +311,16 @@
     "solo-top-5-sonnettes-video-connectees-B0CF8RPX5M",
     "solo-top-5-trackers-gps-antivol-B0935JRJ59",
     "solo-top-5-verrous-securite-enfant-placards-B07N18SHYM",
-    "solo-top-5-antivols-velo-u-B00H3T773O"
+    "solo-top-5-antivols-velo-u-B00H3T773O",
+    "solo-top-5-babyphones-video-B08V8RWP3W"
   ],
-  "lastRunAt": "2026-11-29T17:05:04.322Z",
+  "lastRunAt": "2026-11-29T22:13:53.909Z",
   "dailyCounts": {
     "date": "2026-11-29",
     "requete": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 3
+    "solo": 4
   },
-  "soloIndex": 183
+  "soloIndex": 184
 }
