@@ -313,15 +313,16 @@
     "solo-top-5-verrous-securite-enfant-placards-B07N18SHYM",
     "solo-top-5-antivols-velo-u-B00H3T773O",
     "solo-top-5-babyphones-video-B08V8RWP3W",
-    "solo-top-5-detecteurs-fumee-connectes-B0G47LHXTM"
+    "solo-top-5-detecteurs-fumee-connectes-B0G47LHXTM",
+    "solo-top-5-detecteurs-gaz-monoxyde-B0F21D8M2T"
   ],
-  "lastRunAt": "2026-11-30T07:02:08.363Z",
+  "lastRunAt": "2026-11-30T12:02:32.484Z",
   "dailyCounts": {
     "date": "2026-11-30",
     "requete": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 1
+    "solo": 2
   },
-  "soloIndex": 185
+  "soloIndex": 186
 }
