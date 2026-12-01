@@ -317,15 +317,16 @@
     "solo-top-5-detecteurs-gaz-monoxyde-B0F21D8M2T",
     "solo-top-5-eclairage-exterieur-connecte-B07Z537H44",
     "solo-top-5-extincteurs-couvertures-anti-feu-maison-B09VCH72HP",
-    "solo-top-5-films-securite-anti-effraction-fenetre-B00PR2JMA0"
+    "solo-top-5-films-securite-anti-effraction-fenetre-B00PR2JMA0",
+    "solo-top-5-interphones-video-connectes-B0DYWZX2LW"
   ],
-  "lastRunAt": "2026-12-01T05:59:00.045Z",
+  "lastRunAt": "2026-12-01T12:02:52.009Z",
   "dailyCounts": {
     "date": "2026-12-01",
     "requete": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 189
+  "soloIndex": 190
 }
