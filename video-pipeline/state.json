@@ -323,15 +323,16 @@
     "solo-top-5-kits-alarme-sans-fil-B0GSRWWD14",
     "solo-top-5-kits-videosurveillance-exterieure-B07CQLB8HS",
     "solo-top-5-motorisations-portail-battant-B0D47MLLQK",
-    "solo-top-5-pochettes-ignifuges-documents-B09XBFDM2C"
+    "solo-top-5-pochettes-ignifuges-documents-B09XBFDM2C",
+    "solo-top-5-prises-simulateur-presence-B0B6CSNRS6"
   ],
-  "lastRunAt": "2026-12-03T10:30:21.130Z",
+  "lastRunAt": "2026-12-03T14:14:55.096Z",
   "dailyCounts": {
     "date": "2026-12-03",
     "requete": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 195
+  "soloIndex": 196
 }
