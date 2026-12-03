@@ -321,15 +321,16 @@
     "solo-top-5-interphones-video-connectes-B0DYWZX2LW",
     "solo-top-5-judas-numeriques-porte-B0G5113DT4",
     "solo-top-5-kits-alarme-sans-fil-B0GSRWWD14",
-    "solo-top-5-kits-videosurveillance-exterieure-B07CQLB8HS"
+    "solo-top-5-kits-videosurveillance-exterieure-B07CQLB8HS",
+    "solo-top-5-motorisations-portail-battant-B0D47MLLQK"
   ],
-  "lastRunAt": "2026-12-02T12:02:54.710Z",
+  "lastRunAt": "2026-12-03T04:47:50.360Z",
   "dailyCounts": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "requete": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 1
   },
-  "soloIndex": 193
+  "soloIndex": 194
 }
