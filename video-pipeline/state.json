@@ -327,15 +327,16 @@
     "solo-top-5-prises-simulateur-presence-B0B6CSNRS6",
     "solo-top-5-protections-angles-meubles-enfant-B07D81QSG4",
     "solo-top-5-securite-maison-luxe-B0GFDDX3JX",
-    "solo-top-5-serrures-alarmes-connectees-B08L5TWL9D"
+    "solo-top-5-serrures-alarmes-connectees-B08L5TWL9D",
+    "solo-top-5-serrures-connectees-nuki-alternatives-B0DN1SZCTL"
   ],
-  "lastRunAt": "2026-12-04T12:02:33.747Z",
+  "lastRunAt": "2026-12-04T17:02:28.243Z",
   "dailyCounts": {
     "date": "2026-12-04",
     "requete": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 199
+  "soloIndex": 200
 }
