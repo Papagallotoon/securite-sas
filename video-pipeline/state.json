@@ -332,15 +332,16 @@
     "solo-top-5-sirenes-alarme-exterieures-connectees-B08M5QGR2S",
     "solo-top-5-sonnettes-video-connectees-B0F672TCXQ",
     "solo-top-5-trackers-gps-antivol-B0F5BXC4XM",
-    "solo-top-5-verrous-securite-enfant-placards-B0DMTJXH9W"
+    "solo-top-5-verrous-securite-enfant-placards-B0DMTJXH9W",
+    "req-cambriolage-nuits-hiver"
   ],
-  "lastRunAt": "2026-12-05T14:09:39.426Z",
+  "lastRunAt": "2026-12-07T22:04:00.887Z",
   "dailyCounts": {
-    "date": "2026-12-05",
-    "requete": 0,
+    "date": "2026-12-07",
+    "requete": 1,
     "comparatif": 0,
     "audible": 0,
-    "solo": 3
+    "solo": 0
   },
   "soloIndex": 204
 }
