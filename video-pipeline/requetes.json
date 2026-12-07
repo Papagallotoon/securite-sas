@@ -2602,5 +2602,629 @@
    "alarme piscine",
    "securite piscine enfant"
   ]
+ },
+ {
+  "slug": "req-cambriolage-nuits-hiver",
+  "source": "top-5-kits-alarme-sans-fil",
+  "pick": "tiiwee",
+  "title": "Cambriolages en hiver : pourquoi le risque grimpe",
+  "hook": "Il fait nuit à 17 h… et les cambrioleurs le savent !",
+  "tips": [
+   [
+    "En hiver il fait nuit tôt : une maison toute éteinte en fin d'après-midi montre que personne n'est là.",
+    "Maison éteinte = vide"
+   ],
+   [
+    "Pendant les fêtes, beaucoup de logements restent vides plusieurs jours.",
+    "Absences des fêtes"
+   ],
+   [
+    "Une alarme avec sirène et une lumière programmée suffisent souvent à faire passer ton chemin au voleur.",
+    "Alarme + lumière"
+   ]
+  ],
+  "keywords": [
+   "cambriolage hiver",
+   "cambriolage noel",
+   "alarme maison"
+  ]
+ },
+ {
+  "slug": "req-cadeaux-sapin-fenetre",
+  "source": "top-5-capteurs-ouverture-porte-fenetre-connectes",
+  "pick": "Tapo T110",
+  "title": "Cadeaux sous le sapin : ne les montre pas depuis la rue",
+  "hook": "Ton sapin est juste devant la baie vitrée ?",
+  "tips": [
+   [
+    "Des cadeaux bien visibles depuis la rue, c'est une vitrine pour les voleurs.",
+    "Pas de vitrine"
+   ],
+   [
+    "Le soir, tire les rideaux quand la lumière est allumée.",
+    "Rideaux le soir"
+   ],
+   [
+    "Un capteur d'ouverture sur la baie vitrée t'alerte sur ton téléphone si elle s'ouvre.",
+    "Capteur sur la baie"
+   ]
+  ],
+  "keywords": [
+   "cadeaux noel cambriolage",
+   "securite noel",
+   "capteur ouverture"
+  ]
+ },
+ {
+  "slug": "req-cartons-cadeaux-poubelle",
+  "source": "top-5-cameras-securite-connectees",
+  "pick": "Tapo C210",
+  "title": "Cartons de cadeaux : l'erreur qui attire les voleurs",
+  "hook": "Le carton de la télé posé devant ta poubelle ?",
+  "tips": [
+   [
+    "Un carton de télé ou de console devant chez toi annonce ce qu'il y a dedans.",
+    "Le carton te trahit"
+   ],
+   [
+    "Plie les cartons et mets-les à l'intérieur du bac, ou apporte-les en déchetterie.",
+    "Plie et cache"
+   ],
+   [
+    "Et garde la facture et le numéro de série de tes nouveaux appareils.",
+    "Garde les factures"
+   ]
+  ],
+  "keywords": [
+   "carton cadeau cambriolage",
+   "securite maison noel",
+   "camera surveillance"
+  ]
+ },
+ {
+  "slug": "req-guirlande-sapin-incendie",
+  "source": "top-5-detecteurs-fumee-connectes",
+  "pick": "Konyks",
+  "title": "Guirlande du sapin : les règles pour éviter l'incendie",
+  "hook": "Ta guirlande reste allumée toute la nuit ?",
+  "tips": [
+   [
+    "Éteins la guirlande la nuit et quand tu sors de chez toi.",
+    "Éteins en partant"
+   ],
+   [
+    "Jette une guirlande au fil abîmé et éloigne le sapin du radiateur et de la cheminée.",
+    "Fil abîmé = poubelle"
+   ],
+   [
+    "Et vérifie que ton détecteur de fumée fonctionne, avec le bouton test.",
+    "Teste le détecteur"
+   ]
+  ],
+  "keywords": [
+   "guirlande sapin incendie",
+   "securite sapin noel",
+   "detecteur de fumee"
+  ]
+ },
+ {
+  "slug": "req-bougies-noel-incendie",
+  "source": "top-5-extincteurs-couvertures-anti-feu-maison",
+  "pick": "FLASLD",
+  "title": "Bougies de Noël : les 3 règles anti-incendie",
+  "hook": "Une bougie oubliée, et c'est le drame ?",
+  "tips": [
+   [
+    "Ne laisse jamais une bougie allumée sans surveillance, même cinq minutes.",
+    "Jamais sans surveillance"
+   ],
+   [
+    "Garde-la loin du sapin, des rideaux et des décorations en papier.",
+    "Loin de ce qui brûle"
+   ],
+   [
+    "Une couverture anti-feu près de la cuisine permet d'étouffer un petit départ de feu.",
+    "Couverture anti-feu"
+   ]
+  ],
+  "keywords": [
+   "bougie incendie",
+   "securite noel",
+   "couverture anti feu"
+  ]
+ },
+ {
+  "slug": "req-ramonage-avant-hiver",
+  "source": "top-5-detecteurs-gaz-monoxyde",
+  "pick": "X-Sense",
+  "title": "Ramonage : pourquoi il ne faut pas l'oublier",
+  "hook": "Tu allumes ta cheminée sans l'avoir fait ramoner ?",
+  "tips": [
+   [
+    "Le ramonage est en général obligatoire, souvent une à deux fois par an selon ton département.",
+    "Obligatoire en général"
+   ],
+   [
+    "Fais-le faire par un professionnel et garde le certificat : ton assurance peut le demander.",
+    "Garde le certificat"
+   ],
+   [
+    "Ajoute un détecteur de monoxyde de carbone dans la pièce du poêle ou de la cheminée.",
+    "Détecteur de CO"
+   ]
+  ],
+  "keywords": [
+   "ramonage obligatoire",
+   "ramonage cheminee",
+   "detecteur monoxyde"
+  ]
+ },
+ {
+  "slug": "req-chauffage-appoint-co",
+  "source": "top-5-detecteurs-co-connectes",
+  "pick": "X-Sense Détecteur de Monoxyde de Carbone Conn",
+  "title": "Chauffage d'appoint : les gestes contre le monoxyde",
+  "hook": "Ton chauffage d'appoint tourne toute la soirée ?",
+  "tips": [
+   [
+    "Un chauffage d'appoint à combustion ne doit pas tourner en continu.",
+    "Jamais en continu"
+   ],
+   [
+    "Aère ton logement au moins dix minutes par jour, même quand il fait froid.",
+    "Aère 10 min par jour"
+   ],
+   [
+    "Jamais de barbecue ni de groupe électrogène à l'intérieur.",
+    "Rien de ça dedans"
+   ]
+  ],
+  "keywords": [
+   "chauffage appoint monoxyde",
+   "monoxyde de carbone",
+   "detecteur co"
+  ]
+ },
+ {
+  "slug": "req-symptomes-monoxyde",
+  "source": "top-5-detecteurs-gaz-monoxyde",
+  "pick": "Certifié NF",
+  "title": "Monoxyde de carbone : les signes qui doivent alerter",
+  "hook": "Mal de tête chez toute la famille en même temps ?",
+  "tips": [
+   [
+    "Maux de tête, nausées, vertiges… surtout s'ils touchent plusieurs personnes à la fois.",
+    "Plusieurs malades d'un coup"
+   ],
+   [
+    "Ouvre les fenêtres, arrête les appareils à combustion et sors du logement.",
+    "Aère et sors"
+   ],
+   [
+    "Puis appelle le 15, le 18 ou le 112. Un détecteur te prévient avant les symptômes.",
+    "15, 18 ou 112"
+   ]
+  ],
+  "keywords": [
+   "symptomes monoxyde de carbone",
+   "intoxication monoxyde",
+   "detecteur monoxyde"
+  ]
+ },
+ {
+  "slug": "req-canalisations-gel-absence",
+  "source": "top-5-detecteurs-fuite-eau",
+  "pick": "Shelly",
+  "title": "Canalisations qui gèlent : éviter le dégât des eaux",
+  "hook": "Tu pars au ski en laissant la maison sans chauffage ?",
+  "tips": [
+   [
+    "Laisse le chauffage en mode hors-gel pendant ton absence.",
+    "Mode hors-gel"
+   ],
+   [
+    "Pour une longue absence, coupe l'arrivée d'eau au compteur.",
+    "Coupe l'eau"
+   ],
+   [
+    "Un détecteur de fuite connecté te prévient sur ton téléphone si l'eau coule.",
+    "Alerte sur le téléphone"
+   ]
+  ],
+  "keywords": [
+   "canalisation gel",
+   "degat des eaux hiver",
+   "detecteur fuite eau"
+  ]
+ },
+ {
+  "slug": "req-arnaque-sms-colis",
+  "source": "top-5-livres-cybersecurite",
+  "pick": "Protégez Votre Vie Numérique",
+  "title": "SMS « colis en attente » : l'arnaque des fêtes",
+  "hook": "Un SMS te demande de payer des frais pour ton colis ?",
+  "tips": [
+   [
+    "Un livreur ne te demande pas de payer des frais de livraison par un lien SMS.",
+    "Pas de frais par SMS"
+   ],
+   [
+    "Ne clique pas : ces liens servent à voler ta carte bancaire.",
+    "Ne clique pas"
+   ],
+   [
+    "Vérifie ton colis directement sur le site du transporteur avec ton numéro de suivi.",
+    "Vérifie sur le site officiel"
+   ]
+  ],
+  "keywords": [
+   "arnaque sms colis",
+   "sms colis en attente",
+   "arnaque noel"
+  ]
+ },
+ {
+  "slug": "req-offrir-sonnette-video",
+  "source": "top-5-sonnettes-video-connectees",
+  "pick": "Tapo D230S1",
+  "title": "Offrir une sonnette vidéo : les 3 choses à vérifier",
+  "hook": "Une sonnette vidéo sous le sapin ? Vérifie ça d'abord !",
+  "tips": [
+   [
+    "Le wifi doit bien capter jusqu'à la porte d'entrée.",
+    "Wifi jusqu'à la porte"
+   ],
+   [
+    "Sur batterie ou branchée sur la sonnette existante : regarde ce qui est possible chez la personne.",
+    "Batterie ou filaire"
+   ],
+   [
+    "Vérifie si l'historique des vidéos demande un abonnement ou reste en local.",
+    "Abonnement ou pas"
+   ]
+  ],
+  "keywords": [
+   "sonnette video cadeau",
+   "idee cadeau securite",
+   "sonnette connectee"
+  ]
+ },
+ {
+  "slug": "req-cadeau-bouton-alerte-parents",
+  "source": "top-5-boutons-alerte-personnes-agees",
+  "pick": "ChunHee",
+  "title": "Cadeau pour des parents âgés : le bouton d'alerte",
+  "hook": "Et si le plus beau cadeau, c'était de pouvoir appeler à l'aide ?",
+  "tips": [
+   [
+    "Le bracelet ou le pendentif doit être porté tout le temps, même à la maison.",
+    "Porté tout le temps"
+   ],
+   [
+    "Teste la portée du récepteur dans toutes les pièces, jardin compris.",
+    "Teste la portée"
+   ],
+   [
+    "Il ne remplace pas une téléassistance reliée à un centre d'écoute.",
+    "Pas une téléassistance"
+   ]
+  ],
+  "keywords": [
+   "bouton alerte personne agee",
+   "cadeau parents ages",
+   "bracelet alarme senior"
+  ]
+ },
+ {
+  "slug": "req-traceur-cles-cadeau",
+  "source": "top-5-trackers-gps-antivol",
+  "pick": "SmartTag2",
+  "title": "Traceur pour les clés : le petit cadeau malin",
+  "hook": "Tu perds tes clés tous les matins ?",
+  "tips": [
+   [
+    "Un traceur Bluetooth accroché aux clés les fait sonner depuis ton téléphone.",
+    "Fais sonner tes clés"
+   ],
+   [
+    "Vérifie la compatibilité : certains marchent avec iPhone, d'autres avec Android ou Samsung.",
+    "iPhone ou Android ?"
+   ],
+   [
+    "Sa pile se change en général une fois par an environ.",
+    "Une pile par an"
+   ]
+  ],
+  "keywords": [
+   "traceur cles",
+   "idee cadeau pas cher",
+   "smarttag airtag"
+  ]
+ },
+ {
+  "slug": "req-reveillon-maison-vide",
+  "source": "top-5-prises-simulateur-presence",
+  "pick": "Tapo P100",
+  "title": "Réveillon chez la famille : ta maison reste vide",
+  "hook": "Tu pars fêter le réveillon et la maison reste dans le noir ?",
+  "tips": [
+   [
+    "Programme une lampe avec une prise connectée pour qu'elle s'allume le soir.",
+    "Une lampe programmée"
+   ],
+   [
+    "Ferme portes et fenêtres à clé, même pour une seule soirée.",
+    "Ferme à clé"
+   ],
+   [
+    "Ne publie pas ton départ sur les réseaux sociaux.",
+    "Rien sur les réseaux"
+   ]
+  ],
+  "keywords": [
+   "reveillon cambriolage",
+   "prise connectee",
+   "maison vide noel"
+  ]
+ },
+ {
+  "slug": "req-photos-vacances-reseaux",
+  "source": "top-5-cameras-interieures-connectees",
+  "pick": "Tapo C100",
+  "title": "Photos de vacances sur les réseaux : attends le retour",
+  "hook": "Tu postes ta photo au ski pendant que la maison est vide ?",
+  "tips": [
+   [
+    "Une photo de vacances en direct, c'est dire à tout le monde que ta maison est vide.",
+    "Tu annonces ton absence"
+   ],
+   [
+    "Publie tes photos une fois rentré, ou limite qui peut les voir.",
+    "Poste au retour"
+   ],
+   [
+    "Une caméra intérieure te permet de jeter un œil chez toi depuis ton téléphone.",
+    "Un œil à distance"
+   ]
+  ],
+  "keywords": [
+   "reseaux sociaux cambriolage",
+   "vacances securite maison",
+   "camera interieure"
+  ]
+ },
+ {
+  "slug": "req-piles-bouton-jouets",
+  "source": "top-5-verrous-securite-enfant-placards",
+  "pick": "Dokon",
+  "title": "Piles bouton : le danger caché des jouets de Noël",
+  "hook": "Une petite pile ronde, un vrai danger pour un enfant ?",
+  "tips": [
+   [
+    "Vérifie que le compartiment à piles des jouets se ferme avec une vis.",
+    "Compartiment vissé"
+   ],
+   [
+    "Range les piles neuves et usagées hors de portée, dans un placard verrouillé.",
+    "Placard verrouillé"
+   ],
+   [
+    "Si tu penses qu'un enfant en a avalé une, va aux urgences ou appelle le 15 tout de suite.",
+    "Urgence : le 15"
+   ]
+  ],
+  "keywords": [
+   "pile bouton enfant",
+   "securite jouets noel",
+   "verrou placard bebe"
+  ]
+ },
+ {
+  "slug": "req-sapin-bebe-securite",
+  "source": "top-5-caches-prises-securite-enfant",
+  "pick": "Safety 1st",
+  "title": "Sapin de Noël avec un bébé : le sécuriser",
+  "hook": "Bébé à quatre pattes et un sapin plein de boules ?",
+  "tips": [
+   [
+    "Fixe bien le sapin pour qu'il ne puisse pas basculer.",
+    "Sapin bien fixé"
+   ],
+   [
+    "Mets les décorations fragiles et les petites pièces en hauteur.",
+    "Le fragile en haut"
+   ],
+   [
+    "Cache les prises et range les fils de la guirlande hors de sa portée.",
+    "Prises cachées"
+   ]
+  ],
+  "keywords": [
+   "sapin bebe securite",
+   "securite bebe noel",
+   "cache prise bebe"
+  ]
+ },
+ {
+  "slug": "req-bijoux-cadeaux-ranger",
+  "source": "top-5-coffres-forts-connectes",
+  "pick": "Yale Coffre-Fort Électronique Small",
+  "title": "Bijoux offerts à Noël : où les ranger ?",
+  "hook": "Tes nouveaux bijoux dans la table de nuit ?",
+  "tips": [
+   [
+    "La chambre est l'une des premières pièces fouillées par les cambrioleurs.",
+    "La chambre, trop évident"
+   ],
+   [
+    "Un petit coffre-fort, fixé au mur ou au sol, est bien plus sûr.",
+    "Un coffre fixé"
+   ],
+   [
+    "Prends-les en photo et garde les factures pour ton assurance.",
+    "Photos et factures"
+   ]
+  ],
+  "keywords": [
+   "ranger bijoux securite",
+   "coffre fort maison",
+   "cadeau noel bijoux"
+  ]
+ },
+ {
+  "slug": "req-tester-alarme-avant-fetes",
+  "source": "top-5-kits-alarme-sans-fil",
+  "pick": "AGSHOME",
+  "title": "Alarme : le test à faire avant de partir pour les fêtes",
+  "hook": "Ton alarme marche vraiment ? Teste-la avant de partir !",
+  "tips": [
+   [
+    "Vérifie les piles des détecteurs et de la télécommande.",
+    "Piles des capteurs"
+   ],
+   [
+    "Fais un test de sirène et ouvre une porte pour voir si l'alerte arrive.",
+    "Teste la sirène"
+   ],
+   [
+    "Contrôle que les notifications de l'appli arrivent bien sur ton téléphone.",
+    "Notifications OK ?"
+   ]
+  ],
+  "keywords": [
+   "tester alarme maison",
+   "alarme vacances",
+   "alarme sans fil"
+  ]
+ },
+ {
+  "slug": "req-detecteur-fumee-test",
+  "source": "top-5-detecteurs-fumee-connectes",
+  "pick": "XS0B",
+  "title": "Détecteur de fumée : le test à faire avant Noël",
+  "hook": "Depuis quand tu n'as pas testé ton détecteur de fumée ?",
+  "tips": [
+   [
+    "Appuie sur le bouton test : il doit sonner fort.",
+    "Bouton test"
+   ],
+   [
+    "Dépoussière-le doucement, la poussière peut gêner la détection.",
+    "Dépoussière-le"
+   ],
+   [
+    "Regarde la date sur l'appareil : un détecteur se remplace en général au bout de dix ans.",
+    "Dix ans maximum"
+   ]
+  ],
+  "keywords": [
+   "tester detecteur de fumee",
+   "detecteur fumee",
+   "securite incendie noel"
+  ]
+ },
+ {
+  "slug": "req-boite-cles-famille-fetes",
+  "source": "top-5-boites-a-cles-connectees",
+  "pick": "igloohome",
+  "title": "Famille pour les fêtes : la boîte à clés pratique",
+  "hook": "Tes invités arrivent avant toi pour Noël ?",
+  "tips": [
+   [
+    "Une boîte à clés connectée permet de donner un code temporaire.",
+    "Code temporaire"
+   ],
+   [
+    "Fini la clé cachée sous le pot de fleurs, le premier endroit où cherche un voleur.",
+    "Plus de clé sous le pot"
+   ],
+   [
+    "Change le code une fois les invités partis.",
+    "Change le code"
+   ]
+  ],
+  "keywords": [
+   "boite a cles connectee",
+   "invites noel",
+   "cle sous paillasson"
+  ]
+ },
+ {
+  "slug": "req-velo-offert-antivol",
+  "source": "top-5-antivols-velo-u",
+  "pick": "Kryptonite",
+  "title": "Vélo offert à Noël : l'antivol à prévoir",
+  "hook": "Un vélo neuf sous le sapin… et un antivol ?",
+  "tips": [
+   [
+    "Prends un antivol en U solide plutôt qu'un simple câble.",
+    "Un U, pas un câble"
+   ],
+   [
+    "Attache le cadre à un point fixe, pas seulement la roue.",
+    "Le cadre, pas la roue"
+   ],
+   [
+    "Un vélo neuf vendu par un commerçant doit être marqué : garde bien le numéro.",
+    "Garde le marquage"
+   ]
+  ],
+  "keywords": [
+   "antivol velo",
+   "velo cadeau noel",
+   "antivol u"
+  ]
+ },
+ {
+  "slug": "req-volets-fermes-vacances",
+  "source": "top-5-prises-simulateur-presence",
+  "pick": "VIRONE",
+  "title": "Volets fermés pendant les vacances : bonne idée ?",
+  "hook": "Tu fermes tous les volets avant de partir ?",
+  "tips": [
+   [
+    "Des volets fermés plusieurs jours de suite montrent que la maison est vide.",
+    "Signe d'absence"
+   ],
+   [
+    "Demande à un voisin de les ouvrir et fermer, et une lampe programmée le soir.",
+    "Un voisin + une lampe"
+   ],
+   [
+    "Tu peux aussi t'inscrire à l'Opération Tranquillité Vacances, auprès de la police ou de la gendarmerie.",
+    "Tranquillité Vacances"
+   ]
+  ],
+  "keywords": [
+   "volets fermes vacances",
+   "operation tranquillite vacances",
+   "simulateur presence"
+  ]
+ },
+ {
+  "slug": "req-entretien-chaudiere",
+  "source": "top-5-detecteurs-co-connectes",
+  "pick": "Heiman",
+  "title": "Chaudière : l'entretien annuel obligatoire",
+  "hook": "Ta chaudière n'a pas été vérifiée cette année ?",
+  "tips": [
+   [
+    "L'entretien d'une chaudière est obligatoire chaque année, par un professionnel.",
+    "Chaque année"
+   ],
+   [
+    "Garde l'attestation : elle peut t'être demandée par ton assurance.",
+    "Garde l'attestation"
+   ],
+   [
+    "Une chaudière mal entretenue peut produire du monoxyde : un détecteur te protège.",
+    "Détecteur de CO"
+   ]
+  ],
+  "keywords": [
+   "entretien chaudiere obligatoire",
+   "chaudiere monoxyde",
+   "detecteur co"
+  ]
  }
 ]
