@@ -333,11 +333,12 @@
     "solo-top-5-sonnettes-video-connectees-B0F672TCXQ",
     "solo-top-5-trackers-gps-antivol-B0F5BXC4XM",
     "solo-top-5-verrous-securite-enfant-placards-B0DMTJXH9W",
-    "req-cambriolage-nuits-hiver"
+    "req-cambriolage-nuits-hiver",
+    "req-cadeaux-sapin-fenetre"
   ],
-  "lastRunAt": "2026-12-07T22:04:00.887Z",
+  "lastRunAt": "2026-12-08T04:32:41.141Z",
   "dailyCounts": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "requete": 1,
     "comparatif": 0,
     "audible": 0,
