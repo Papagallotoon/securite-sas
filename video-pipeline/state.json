@@ -334,12 +334,13 @@
     "solo-top-5-trackers-gps-antivol-B0F5BXC4XM",
     "solo-top-5-verrous-securite-enfant-placards-B0DMTJXH9W",
     "req-cambriolage-nuits-hiver",
-    "req-cadeaux-sapin-fenetre"
+    "req-cadeaux-sapin-fenetre",
+    "req-cartons-cadeaux-poubelle"
   ],
-  "lastRunAt": "2026-12-08T04:32:41.141Z",
+  "lastRunAt": "2026-12-08T17:05:35.475Z",
   "dailyCounts": {
     "date": "2026-12-08",
-    "requete": 1,
+    "requete": 2,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
