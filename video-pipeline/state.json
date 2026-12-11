@@ -343,12 +343,13 @@
     "req-canalisations-gel-absence",
     "req-arnaque-sms-colis",
     "req-offrir-sonnette-video",
-    "req-cadeau-bouton-alerte-parents"
+    "req-cadeau-bouton-alerte-parents",
+    "req-traceur-cles-cadeau"
   ],
-  "lastRunAt": "2026-12-11T09:39:49.347Z",
+  "lastRunAt": "2026-12-11T21:52:11.835Z",
   "dailyCounts": {
     "date": "2026-12-11",
-    "requete": 3,
+    "requete": 4,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
