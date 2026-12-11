@@ -340,12 +340,13 @@
     "req-bougies-noel-incendie",
     "req-ramonage-avant-hiver",
     "req-chauffage-appoint-co",
-    "req-canalisations-gel-absence"
+    "req-canalisations-gel-absence",
+    "req-arnaque-sms-colis"
   ],
-  "lastRunAt": "2026-12-10T20:44:18.718Z",
+  "lastRunAt": "2026-12-11T01:49:51.494Z",
   "dailyCounts": {
-    "date": "2026-12-10",
-    "requete": 2,
+    "date": "2026-12-11",
+    "requete": 1,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
