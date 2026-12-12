@@ -347,12 +347,13 @@
     "req-traceur-cles-cadeau",
     "req-symptomes-monoxyde",
     "req-reveillon-maison-vide",
-    "req-photos-vacances-reseaux"
+    "req-photos-vacances-reseaux",
+    "req-piles-bouton-jouets"
   ],
-  "lastRunAt": "2026-12-12T10:05:01.139Z",
+  "lastRunAt": "2026-12-12T20:34:16.283Z",
   "dailyCounts": {
     "date": "2026-12-12",
-    "requete": 3,
+    "requete": 4,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
