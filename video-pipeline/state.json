@@ -350,12 +350,13 @@
     "req-photos-vacances-reseaux",
     "req-piles-bouton-jouets",
     "req-sapin-bebe-securite",
-    "req-bijoux-cadeaux-ranger"
+    "req-bijoux-cadeaux-ranger",
+    "req-tester-alarme-avant-fetes"
   ],
-  "lastRunAt": "2026-12-13T03:38:19.384Z",
+  "lastRunAt": "2026-12-13T07:56:34.232Z",
   "dailyCounts": {
     "date": "2026-12-13",
-    "requete": 2,
+    "requete": 3,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
