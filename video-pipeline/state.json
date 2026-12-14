@@ -354,12 +354,13 @@
     "req-tester-alarme-avant-fetes",
     "req-detecteur-fumee-test",
     "req-boite-cles-famille-fetes",
-    "req-velo-offert-antivol"
+    "req-velo-offert-antivol",
+    "req-volets-fermes-vacances"
   ],
-  "lastRunAt": "2026-12-14T05:50:08.559Z",
+  "lastRunAt": "2026-12-14T22:15:41.168Z",
   "dailyCounts": {
     "date": "2026-12-14",
-    "requete": 2,
+    "requete": 3,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
