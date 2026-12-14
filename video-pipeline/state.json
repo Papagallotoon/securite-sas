@@ -352,12 +352,13 @@
     "req-sapin-bebe-securite",
     "req-bijoux-cadeaux-ranger",
     "req-tester-alarme-avant-fetes",
-    "req-detecteur-fumee-test"
+    "req-detecteur-fumee-test",
+    "req-boite-cles-famille-fetes"
   ],
-  "lastRunAt": "2026-12-13T19:50:51.342Z",
+  "lastRunAt": "2026-12-14T00:00:43.051Z",
   "dailyCounts": {
-    "date": "2026-12-13",
-    "requete": 4,
+    "date": "2026-12-14",
+    "requete": 1,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
