@@ -3226,5 +3226,655 @@
    "chaudiere monoxyde",
    "detecteur co"
   ]
+ },
+ {
+  "slug": "req-operation-tranquillite-vacances",
+  "source": "top-5-prises-simulateur-presence",
+  "pick": "SURFOU",
+  "title": "Opération Tranquillité Vacances : la surveillance gratuite",
+  "hook": "Tu pars pour les fêtes ? La police peut surveiller ta maison gratuitement.",
+  "tips": [
+   [
+    "Inscris-toi au commissariat ou à la gendarmerie, ou en ligne, quelques jours avant ton départ.",
+    "Inscription gratuite"
+   ],
+   [
+    "Des patrouilles passent alors devant chez toi pendant ton absence.",
+    "Patrouilles"
+   ],
+   [
+    "Le dispositif fonctionne toute l'année, pas seulement l'été.",
+    "Toute l'année"
+   ]
+  ],
+  "keywords": [
+   "operation tranquillite vacances",
+   "surveillance maison vacances",
+   "cambriolage fetes"
+  ]
+ },
+ {
+  "slug": "req-voisin-confiance-absence",
+  "source": "top-5-boites-a-cles-connectees",
+  "pick": "Populife",
+  "title": "Partir pour les fêtes : le rôle du voisin de confiance",
+  "hook": "Ton meilleur système de sécurité, c'est peut-être ton voisin.",
+  "tips": [
+   [
+    "Demande-lui de relever ton courrier : une boîte qui déborde trahit ton absence.",
+    "Le courrier"
+   ],
+   [
+    "S'il peut, qu'il ouvre et ferme tes volets de temps en temps.",
+    "Les volets"
+   ],
+   [
+    "Laisse-lui un accès sûr plutôt qu'une clé cachée sous le paillasson.",
+    "Accès sécurisé"
+   ]
+  ],
+  "keywords": [
+   "absence maison voisin",
+   "cambriolage vacances noel",
+   "boite a cles"
+  ]
+ },
+ {
+  "slug": "req-reveillon-enfants-dangers",
+  "source": "top-5-verrous-securite-enfant-placards",
+  "pick": "Bloque-Portes",
+  "title": "Réveillon avec des enfants : ce qu'il faut ranger",
+  "hook": "Pendant le réveillon, les enfants trouvent tout ce qui traîne.",
+  "tips": [
+   [
+    "Ne laisse pas traîner les verres d'alcool, même presque vides.",
+    "Les verres"
+   ],
+   [
+    "Les sacs des invités contiennent parfois des médicaments : range-les en hauteur.",
+    "Les sacs des invités"
+   ],
+   [
+    "Bloque les placards du bas avec des verrous adhésifs.",
+    "Les placards"
+   ]
+  ],
+  "keywords": [
+   "securite enfant reveillon",
+   "enfant noel danger",
+   "bloque porte bebe"
+  ]
+ },
+ {
+  "slug": "req-sapin-naturel-sec",
+  "source": "top-5-detecteurs-fumee-connectes",
+  "pick": "Meross",
+  "title": "Sapin naturel : pourquoi il devient dangereux en séchant",
+  "hook": "Un sapin sec s'enflamme en quelques secondes.",
+  "tips": [
+   [
+    "Si ton pied de sapin a une réserve, remets de l'eau régulièrement.",
+    "Arrose le pied"
+   ],
+   [
+    "Éloigne-le des radiateurs, de la cheminée et des bougies.",
+    "Loin du chaud"
+   ],
+   [
+    "Dès qu'il perd beaucoup d'aiguilles, sors-le de la maison.",
+    "Sors-le à temps"
+   ]
+  ],
+  "keywords": [
+   "sapin naturel incendie",
+   "sapin sec danger",
+   "detecteur de fumee"
+  ]
+ },
+ {
+  "slug": "req-faux-calendriers",
+  "source": "top-5-judas-numeriques-porte",
+  "pick": "Imou",
+  "title": "Calendriers de fin d'année : attention aux faux vendeurs",
+  "hook": "On sonne pour te vendre un calendrier ? Vérifie avant d'ouvrir.",
+  "tips": [
+   [
+    "Demande la carte professionnelle ou l'ordre de mission.",
+    "La carte"
+   ],
+   [
+    "Ne fais entrer personne chez toi pour faire la monnaie.",
+    "Reste sur le seuil"
+   ],
+   [
+    "Un judas numérique te montre qui est là avant d'ouvrir.",
+    "Regarde avant"
+   ]
+  ],
+  "keywords": [
+   "faux calendrier pompiers",
+   "arnaque porte a porte",
+   "judas numerique"
+  ]
+ },
+ {
+  "slug": "req-feu-cheminee-securite",
+  "source": "top-5-detecteurs-co-connectes",
+  "pick": "MOES",
+  "title": "Feu de cheminée : les règles pour les soirées d'hiver",
+  "hook": "Un bon feu de cheminée, oui. Mais pas n'importe comment.",
+  "tips": [
+   [
+    "N'utilise jamais d'alcool ou d'essence pour allumer le feu.",
+    "Jamais d'accélérant"
+   ],
+   [
+    "Place un pare-feu devant le foyer contre les projections.",
+    "Un pare-feu"
+   ],
+   [
+    "Un détecteur de fumée et de monoxyde veille pendant que tu dors.",
+    "Fumée et CO"
+   ]
+  ],
+  "keywords": [
+   "securite cheminee",
+   "feu de cheminee conseils",
+   "detecteur monoxyde cheminee"
+  ]
+ },
+ {
+  "slug": "req-radiateur-appoint-incendie",
+  "source": "top-5-detecteurs-fumee-connectes",
+  "pick": "Kit Détecteur",
+  "title": "Radiateur d'appoint électrique : les règles anti-incendie",
+  "hook": "Ton petit radiateur d'appoint peut déclencher un incendie.",
+  "tips": [
+   [
+    "Ne le couvre jamais et n'y fais pas sécher de linge.",
+    "Ne rien poser dessus"
+   ],
+   [
+    "Branche-le directement au mur, pas sur une multiprise.",
+    "Direct au mur"
+   ],
+   [
+    "Éteins-le quand tu dors ou que tu quittes la pièce.",
+    "Éteins-le"
+   ]
+  ],
+  "keywords": [
+   "radiateur appoint incendie",
+   "chauffage electrique danger",
+   "detecteur fumee"
+  ]
+ },
+ {
+  "slug": "req-cendres-cheminee-poubelle",
+  "source": "top-5-extincteurs-couvertures-anti-feu-maison",
+  "pick": "Gloria",
+  "title": "Cendres de cheminée : l'erreur qui provoque des incendies",
+  "hook": "Tes cendres peuvent encore brûler plusieurs jours après le feu.",
+  "tips": [
+   [
+    "Mets les cendres dans un seau en métal avec un couvercle.",
+    "Seau en métal"
+   ],
+   [
+    "Pose-le dehors, loin du bois et de la maison.",
+    "Dehors"
+   ],
+   [
+    "Jamais dans un sac plastique ni directement dans la poubelle.",
+    "Pas à la poubelle"
+   ]
+  ],
+  "keywords": [
+   "cendres chaudes incendie",
+   "jeter cendres cheminee",
+   "extincteur maison"
+  ]
+ },
+ {
+  "slug": "req-cadeaux-valeur-assurance",
+  "source": "top-5-coffres-forts-connectes",
+  "pick": "Xcase",
+  "title": "Cadeau de valeur à Noël : pense à ton assurance",
+  "hook": "Un bijou ou un objet cher sous le sapin ? Vérifie ton contrat.",
+  "tips": [
+   [
+    "Garde la facture et prends une photo de l'objet.",
+    "Facture et photo"
+   ],
+   [
+    "Vérifie le plafond prévu pour les objets de valeur.",
+    "Le plafond"
+   ],
+   [
+    "Certains contrats exigent un coffre pour les bijoux : lis ton contrat.",
+    "Coffre exigé ?"
+   ]
+  ],
+  "keywords": [
+   "assurance objet de valeur",
+   "bijoux assurance habitation",
+   "coffre fort bijoux"
+  ]
+ },
+ {
+  "slug": "req-objet-connecte-cadeau-reglages",
+  "source": "top-5-cameras-interieures-connectees",
+  "pick": "eufy E220",
+  "title": "Objet connecté reçu à Noël : 3 réglages de sécurité",
+  "hook": "Tu as reçu une caméra ou un objet connecté ? Fais ça avant tout.",
+  "tips": [
+   [
+    "Remplace tout de suite le mot de passe par défaut.",
+    "Nouveau mot de passe"
+   ],
+   [
+    "Active la double authentification sur l'application.",
+    "Double authentification"
+   ],
+   [
+    "Installe les mises à jour dès qu'elles arrivent.",
+    "Mises à jour"
+   ]
+  ],
+  "keywords": [
+   "securiser objet connecte",
+   "camera connectee piratage",
+   "cadeau noel connecte"
+  ]
+ },
+ {
+  "slug": "req-revendre-cadeaux-arnaques",
+  "source": "top-5-livres-cybersecurite",
+  "pick": "Principes Fondamentaux",
+  "title": "Revendre ses cadeaux en ligne : les arnaques à éviter",
+  "hook": "Tu revends un cadeau ? Les arnaqueurs t'attendent.",
+  "tips": [
+   [
+    "Ne communique jamais un code reçu par SMS à un acheteur.",
+    "Aucun code"
+   ],
+   [
+    "Méfie-toi d'un lien de paiement envoyé par message.",
+    "Pas de lien"
+   ],
+   [
+    "Privilégie la remise en main propre dans un lieu public.",
+    "Main propre"
+   ]
+  ],
+  "keywords": [
+   "revendre cadeaux arnaque",
+   "arnaque vente en ligne",
+   "arnaque leboncoin"
+  ]
+ },
+ {
+  "slug": "req-poele-cheminee-bebe",
+  "source": "top-5-barrieres-securite-escalier-enfant",
+  "pick": "VOUNOT",
+  "title": "Poêle ou cheminée avec un bébé : la barrière",
+  "hook": "Un poêle brûlant à hauteur de bébé, ça ne pardonne pas.",
+  "tips": [
+   [
+    "Installe une barrière à bonne distance tout autour du foyer.",
+    "Une barrière"
+   ],
+   [
+    "La vitre reste chaude longtemps après l'extinction du feu.",
+    "Ça reste chaud"
+   ],
+   [
+    "Ne laisse jamais un enfant seul dans la pièce quand le feu est allumé.",
+    "Jamais seul"
+   ]
+  ],
+  "keywords": [
+   "barriere poele bebe",
+   "securite cheminee enfant",
+   "pare feu bebe"
+  ]
+ },
+ {
+  "slug": "req-groupe-electrogene-co",
+  "source": "top-5-detecteurs-co-connectes",
+  "pick": "X-Sense Détecteur de Fumée et de CO",
+  "title": "Groupe électrogène : jamais à l'intérieur",
+  "hook": "Une panne de courant en hiver ? Attention au groupe électrogène.",
+  "tips": [
+   [
+    "Ne l'utilise jamais dans la maison, le garage ou la cave.",
+    "Jamais dedans"
+   ],
+   [
+    "Place-le dehors, loin des portes et des fenêtres.",
+    "Dehors"
+   ],
+   [
+    "Un détecteur de monoxyde t'alerte d'un gaz que tu ne sens pas.",
+    "Détecteur de CO"
+   ]
+  ],
+  "keywords": [
+   "groupe electrogene monoxyde",
+   "panne courant hiver",
+   "detecteur co"
+  ]
+ },
+ {
+  "slug": "req-degivrer-moteur-allume",
+  "source": "top-5-trackers-gps-antivol",
+  "pick": "Apple AirTag",
+  "title": "Dégivrer sa voiture moteur allumé : la mauvaise idée",
+  "hook": "Tu laisses chauffer ta voiture le matin, clés sur le contact ?",
+  "tips": [
+   [
+    "Une voiture qui tourne sans personne dedans, c'est un vol en quelques secondes.",
+    "Vol express"
+   ],
+   [
+    "Si les clés sont dans la voiture, ton assurance peut refuser d'indemniser.",
+    "Assurance"
+   ],
+   [
+    "Gratte le pare-brise, et garde un traceur caché dans la voiture.",
+    "Un traceur"
+   ]
+  ],
+  "keywords": [
+   "degivrer voiture moteur",
+   "vol voiture hiver",
+   "traceur voiture"
+  ]
+ },
+ {
+  "slug": "req-verglas-chute-senior",
+  "source": "top-5-boutons-alerte-personnes-agees",
+  "pick": "C1",
+  "title": "Verglas : protéger un parent âgé des chutes",
+  "hook": "L'hiver, une simple marche gelée peut tout changer.",
+  "tips": [
+   [
+    "Répands du sel ou du sable devant l'entrée par temps de gel.",
+    "Sel ou sable"
+   ],
+   [
+    "Des chaussures à semelle antidérapante limitent les glissades.",
+    "Antidérapant"
+   ],
+   [
+    "Un bouton d'appel permet de prévenir quelqu'un en cas de chute.",
+    "Bouton d'appel"
+   ]
+  ],
+  "keywords": [
+   "chute senior hiver",
+   "verglas personne agee",
+   "bouton appel urgence"
+  ]
+ },
+ {
+  "slug": "req-coffre-fort-fixer",
+  "source": "top-5-coffres-forts-connectes",
+  "pick": "Amazon Basics",
+  "title": "Coffre-fort : pourquoi il faut absolument le fixer",
+  "hook": "Un coffre-fort pas fixé, un cambrioleur l'emporte avec lui.",
+  "tips": [
+   [
+    "Fixe-le au mur ou au sol avec les chevilles fournies.",
+    "Fixe-le"
+   ],
+   [
+    "Choisis un mur porteur ou une dalle en béton si possible.",
+    "Support solide"
+   ],
+   [
+    "Installe-le dans un endroit discret, pas dans la chambre en évidence.",
+    "Discret"
+   ]
+  ],
+  "keywords": [
+   "fixer coffre fort",
+   "coffre fort maison",
+   "coffre fort electronique"
+  ]
+ },
+ {
+  "slug": "req-alarme-fausses-alertes",
+  "source": "top-5-detecteurs-alarme-diy",
+  "pick": "Mouvement P1",
+  "title": "Alarme : éviter les fausses alertes",
+  "hook": "Ton alarme sonne pour rien ? Voici pourquoi.",
+  "tips": [
+   [
+    "Éloigne les détecteurs de mouvement des radiateurs et des fenêtres en plein soleil.",
+    "Loin du chaud"
+   ],
+   [
+    "Avec un animal, règle la sensibilité ou oriente le détecteur plus haut.",
+    "Animaux"
+   ],
+   [
+    "Vérifie régulièrement les piles des capteurs.",
+    "Les piles"
+   ]
+  ],
+  "keywords": [
+   "fausse alerte alarme",
+   "detecteur mouvement animaux",
+   "alarme sonne seule"
+  ]
+ },
+ {
+  "slug": "req-camera-exterieure-froid",
+  "source": "top-5-cameras-solaires-exterieures",
+  "pick": "COOAU",
+  "title": "Caméra extérieure en hiver : ce que le froid change",
+  "hook": "Ta caméra sur batterie tient moins longtemps en hiver ? C'est normal.",
+  "tips": [
+   [
+    "Le froid réduit l'autonomie des batteries : recharge plus souvent.",
+    "Autonomie"
+   ],
+   [
+    "En hiver, un panneau solaire produit moins : oriente-le plein sud si possible.",
+    "Plein sud"
+   ],
+   [
+    "Essuie l'objectif après la pluie ou le givre.",
+    "Objectif propre"
+   ]
+  ],
+  "keywords": [
+   "camera exterieure hiver",
+   "camera solaire hiver",
+   "batterie camera froid"
+  ]
+ },
+ {
+  "slug": "req-ski-vol-skis",
+  "source": "top-5-cadenas-connectes",
+  "pick": "ROCKBROS",
+  "title": "Au ski : ne te fais pas voler tes skis",
+  "hook": "Pause au restaurant d'altitude… et tes skis ont disparu ?",
+  "tips": [
+   [
+    "Attache tes skis au râtelier avec un antivol.",
+    "Un antivol"
+   ],
+   [
+    "Sépare les deux skis : un voleur cherche une paire complète.",
+    "Sépare-les"
+   ],
+   [
+    "Note la marque et le numéro de série de ton matériel.",
+    "Numéro de série"
+   ]
+  ],
+  "keywords": [
+   "vol de ski",
+   "antivol ski",
+   "vacances ski securite"
+  ]
+ },
+ {
+  "slug": "req-location-ski-affaires",
+  "source": "top-5-coffres-forts-connectes",
+  "pick": "Uplock",
+  "title": "Location de vacances : protéger tes affaires",
+  "hook": "Dans un appartement de location, où mettre tes objets de valeur ?",
+  "tips": [
+   [
+    "Ferme toujours à clé, même pour une sortie courte.",
+    "Ferme à clé"
+   ],
+   [
+    "Ne laisse rien de valeur visible depuis la fenêtre.",
+    "Rien en vue"
+   ],
+   [
+    "Un coffre portable s'attache avec un câble à un meuble fixe.",
+    "Coffre portable"
+   ]
+  ],
+  "keywords": [
+   "securite location vacances",
+   "coffre fort portable",
+   "vacances ski vol"
+  ]
+ },
+ {
+  "slug": "req-soldes-faux-sites",
+  "source": "top-5-livres-cybersecurite",
+  "pick": "Nouvelle Génération",
+  "title": "Soldes d'hiver : repérer un faux site",
+  "hook": "Une promo incroyable ? C'est peut-être un faux site.",
+  "tips": [
+   [
+    "Vérifie l'adresse exacte du site, lettre par lettre.",
+    "L'adresse"
+   ],
+   [
+    "Un prix beaucoup trop bas doit t'alerter.",
+    "Trop beau"
+   ],
+   [
+    "Cherche les mentions légales et des avis ailleurs que sur le site.",
+    "Mentions légales"
+   ]
+  ],
+  "keywords": [
+   "faux site soldes",
+   "arnaque soldes",
+   "reconnaitre faux site"
+  ]
+ },
+ {
+  "slug": "req-detecteur-fumee-obligatoire",
+  "source": "top-5-detecteurs-fumee-connectes",
+  "pick": "X-Sense Kit",
+  "title": "Détecteur de fumée : ce que dit la loi",
+  "hook": "Le détecteur de fumée est obligatoire. Tu en as un ?",
+  "tips": [
+   [
+    "Chaque logement doit avoir au moins un détecteur de fumée.",
+    "Obligatoire"
+   ],
+   [
+    "Il doit être conforme à la norme NF EN 14604.",
+    "Norme EN 14604"
+   ],
+   [
+    "Installe-le au plafond, dans le couloir qui mène aux chambres.",
+    "Près des chambres"
+   ]
+  ],
+  "keywords": [
+   "detecteur de fumee obligatoire",
+   "daaf loi",
+   "norme en 14604"
+  ]
+ },
+ {
+  "slug": "req-aerer-fenetre-oubli",
+  "source": "top-5-capteurs-ouverture-porte-fenetre-connectes",
+  "pick": "Aqara Détecteur Ouverture Porte Fenêtre Zigbe",
+  "title": "Aérer en hiver sans oublier la fenêtre ouverte",
+  "hook": "Tu as aéré ce matin… et la fenêtre est restée ouverte ?",
+  "tips": [
+   [
+    "Aérer 5 à 10 minutes par jour suffit, même en hiver.",
+    "5 à 10 minutes"
+   ],
+   [
+    "Une fenêtre oubliée ouverte, c'est une porte d'entrée pour un voleur.",
+    "Porte d'entrée"
+   ],
+   [
+    "Un capteur d'ouverture te prévient sur ton téléphone.",
+    "Une alerte"
+   ]
+  ],
+  "keywords": [
+   "fenetre ouverte oubli",
+   "capteur ouverture fenetre",
+   "aerer en hiver"
+  ]
+ },
+ {
+  "slug": "req-piscine-hiver-securite",
+  "source": "top-5-alarmes-piscine-connectees",
+  "pick": "Solo",
+  "title": "Piscine en hiver : la sécurité ne s'arrête pas",
+  "hook": "Piscine fermée pour l'hiver ? Le danger, lui, reste là.",
+  "tips": [
+   [
+    "Une bâche d'hivernage n'est pas forcément une bâche de sécurité.",
+    "Bâche d'hiver ≠ sécurité"
+   ],
+   [
+    "Laisse ton dispositif de sécurité en place et en état de marche.",
+    "Reste en place"
+   ],
+   [
+    "Surveille toujours les enfants près du bassin, même en hiver.",
+    "Surveillance"
+   ]
+  ],
+  "keywords": [
+   "piscine hiver securite",
+   "alarme piscine hiver",
+   "bache hivernage"
+  ]
+ },
+ {
+  "slug": "req-resolutions-securite-2027",
+  "source": "top-5-detecteurs-alarme-diy",
+  "pick": "IntelliTAG",
+  "title": "3 bonnes résolutions sécurité pour la nouvelle année",
+  "hook": "Nouvelle année : trois gestes simples pour une maison plus sûre.",
+  "tips": [
+   [
+    "Teste tes détecteurs de fumée et change les piles si besoin.",
+    "Teste les détecteurs"
+   ],
+   [
+    "Fais l'inventaire de tes objets de valeur avec des photos.",
+    "L'inventaire"
+   ],
+   [
+    "Ajoute un capteur sur la porte ou la fenêtre la plus exposée.",
+    "Un capteur"
+   ]
+  ],
+  "keywords": [
+   "resolution securite maison",
+   "securite maison nouvelle annee",
+   "capteur alarme"
+  ]
  }
 ]

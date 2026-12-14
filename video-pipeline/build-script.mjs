@@ -4,6 +4,14 @@
 import fs from "node:fs";
 import { ARTICLES_DIR, INTRO_BG_PATH, SITUATION_IMAGES } from "./config.mjs";
 
+// Du 1er novembre au 24 decembre (heure de Paris) : l'outro rappelle que le
+// produit est aussi une idee cadeau. Apres le 24 decembre, retour a la normale.
+function noelOutro() {
+  const d = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Paris" }));
+  const m = d.getMonth();
+  return m === 10 || (m === 11 && d.getDate() <= 24) ? " C'est aussi un beau cadeau à faire pour Noël !" : "";
+}
+
 function clean(text) {
   return text.replace(/\s+/g, " ").trim();
 }
@@ -281,7 +289,7 @@ function buildRequeteScript(article) {
   });
   lines.push({
     id: "outro",
-    spoken: "Le lien est juste en dessous. Abonne-toi pour d'autres astuces sécurité !",
+    spoken: `Le lien est juste en dessous.${noelOutro()} Abonne-toi pour d'autres astuces sécurité !`,
     caption: "Lien en description",
     image: INTRO_BG_PATH,
     fullBleed: true,
@@ -360,8 +368,8 @@ export function buildScript(article) {
     // A single-product spotlight has nothing to choose between.
     spoken:
       products.length === 1
-        ? "Le lien est juste en dessous. Si la vidéo t'a plu, mets un j'aime et abonne-toi, ça nous aide énormément !"
-        : "Alors, lequel est ton coup de cœur ? Tous les liens sont juste en dessous. Abonne-toi pour la suite !",
+        ? `Le lien est juste en dessous.${noelOutro()} Si la vidéo t'a plu, mets un j'aime et abonne-toi, ça nous aide énormément !`
+        : `Alors, lequel est ton coup de cœur ? Tous les liens sont juste en dessous.${noelOutro()} Abonne-toi pour la suite !`,
     caption: "Liens en description",
     image: outroCover,
     fullBleed: true,
