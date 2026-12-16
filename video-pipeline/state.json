@@ -359,12 +359,13 @@
     "req-entretien-chaudiere",
     "req-reveillon-enfants-dangers",
     "req-faux-calendriers",
-    "req-sapin-naturel-sec"
+    "req-sapin-naturel-sec",
+    "req-voisin-confiance-absence"
   ],
-  "lastRunAt": "2026-12-16T01:00:37.248Z",
+  "lastRunAt": "2026-12-16T05:27:55.233Z",
   "dailyCounts": {
     "date": "2026-12-16",
-    "requete": 1,
+    "requete": 2,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
