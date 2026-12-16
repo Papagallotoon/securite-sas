@@ -363,12 +363,13 @@
     "req-voisin-confiance-absence",
     "req-cendres-cheminee-poubelle",
     "req-operation-tranquillite-vacances",
-    "req-feu-cheminee-securite"
+    "req-feu-cheminee-securite",
+    "req-cadeaux-valeur-assurance"
   ],
-  "lastRunAt": "2026-12-16T19:04:49.977Z",
+  "lastRunAt": "2026-12-16T22:44:05.739Z",
   "dailyCounts": {
     "date": "2026-12-16",
-    "requete": 5,
+    "requete": 6,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
