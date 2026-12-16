@@ -361,12 +361,13 @@
     "req-faux-calendriers",
     "req-sapin-naturel-sec",
     "req-voisin-confiance-absence",
-    "req-cendres-cheminee-poubelle"
+    "req-cendres-cheminee-poubelle",
+    "req-operation-tranquillite-vacances"
   ],
-  "lastRunAt": "2026-12-16T08:56:05.866Z",
+  "lastRunAt": "2026-12-16T15:55:04.945Z",
   "dailyCounts": {
     "date": "2026-12-16",
-    "requete": 3,
+    "requete": 4,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
