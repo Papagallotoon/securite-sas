@@ -364,12 +364,13 @@
     "req-cendres-cheminee-poubelle",
     "req-operation-tranquillite-vacances",
     "req-feu-cheminee-securite",
-    "req-cadeaux-valeur-assurance"
+    "req-cadeaux-valeur-assurance",
+    "req-objet-connecte-cadeau-reglages"
   ],
-  "lastRunAt": "2026-12-16T22:44:05.739Z",
+  "lastRunAt": "2026-12-17T11:33:39.855Z",
   "dailyCounts": {
-    "date": "2026-12-16",
-    "requete": 6,
+    "date": "2026-12-17",
+    "requete": 1,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
