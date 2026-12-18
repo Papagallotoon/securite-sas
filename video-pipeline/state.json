@@ -369,12 +369,13 @@
     "req-radiateur-appoint-incendie",
     "req-revendre-cadeaux-arnaques",
     "req-poele-cheminee-bebe",
-    "req-degivrer-moteur-allume"
+    "req-degivrer-moteur-allume",
+    "req-groupe-electrogene-co"
   ],
-  "lastRunAt": "2026-12-18T15:13:57.095Z",
+  "lastRunAt": "2026-12-18T19:57:15.481Z",
   "dailyCounts": {
     "date": "2026-12-18",
-    "requete": 2,
+    "requete": 3,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
