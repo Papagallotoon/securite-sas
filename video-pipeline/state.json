@@ -370,12 +370,13 @@
     "req-revendre-cadeaux-arnaques",
     "req-poele-cheminee-bebe",
     "req-degivrer-moteur-allume",
-    "req-groupe-electrogene-co"
+    "req-groupe-electrogene-co",
+    "req-verglas-chute-senior"
   ],
-  "lastRunAt": "2026-12-18T19:57:15.481Z",
+  "lastRunAt": "2026-12-19T10:36:44.980Z",
   "dailyCounts": {
-    "date": "2026-12-18",
-    "requete": 3,
+    "date": "2026-12-19",
+    "requete": 1,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
