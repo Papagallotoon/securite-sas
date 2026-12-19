@@ -371,12 +371,13 @@
     "req-poele-cheminee-bebe",
     "req-degivrer-moteur-allume",
     "req-groupe-electrogene-co",
-    "req-verglas-chute-senior"
+    "req-verglas-chute-senior",
+    "req-coffre-fort-fixer"
   ],
-  "lastRunAt": "2026-12-19T10:36:44.980Z",
+  "lastRunAt": "2026-12-19T14:28:29.796Z",
   "dailyCounts": {
     "date": "2026-12-19",
-    "requete": 1,
+    "requete": 2,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
