@@ -372,12 +372,13 @@
     "req-degivrer-moteur-allume",
     "req-groupe-electrogene-co",
     "req-verglas-chute-senior",
-    "req-coffre-fort-fixer"
+    "req-coffre-fort-fixer",
+    "req-alarme-fausses-alertes"
   ],
-  "lastRunAt": "2026-12-19T14:28:29.796Z",
+  "lastRunAt": "2026-12-19T19:13:53.507Z",
   "dailyCounts": {
     "date": "2026-12-19",
-    "requete": 2,
+    "requete": 3,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
