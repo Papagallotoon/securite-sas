@@ -373,12 +373,13 @@
     "req-groupe-electrogene-co",
     "req-verglas-chute-senior",
     "req-coffre-fort-fixer",
-    "req-alarme-fausses-alertes"
+    "req-alarme-fausses-alertes",
+    "req-camera-exterieure-froid"
   ],
-  "lastRunAt": "2026-12-19T19:13:53.507Z",
+  "lastRunAt": "2026-12-20T10:42:48.164Z",
   "dailyCounts": {
-    "date": "2026-12-19",
-    "requete": 3,
+    "date": "2026-12-20",
+    "requete": 1,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
