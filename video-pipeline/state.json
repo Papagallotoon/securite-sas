@@ -378,12 +378,13 @@
     "req-ski-vol-skis",
     "req-soldes-faux-sites",
     "req-detecteur-fumee-obligatoire",
-    "req-aerer-fenetre-oubli"
+    "req-aerer-fenetre-oubli",
+    "req-location-ski-affaires"
   ],
-  "lastRunAt": "2026-12-21T22:42:16.475Z",
+  "lastRunAt": "2026-12-22T18:35:32.342Z",
   "dailyCounts": {
-    "date": "2026-12-21",
-    "requete": 2,
+    "date": "2026-12-22",
+    "requete": 1,
     "comparatif": 0,
     "audible": 0,
     "solo": 0
